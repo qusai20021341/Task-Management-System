@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TaskManagmentSystemAPI/TaskManagmentSystemAPI.csproj" />
+  <Project Path="TMS.BLL/TMS.BLL.csproj" />
+  <Project Path="TMS.DAL/TMS.DAL.csproj" />
+</Solution>
