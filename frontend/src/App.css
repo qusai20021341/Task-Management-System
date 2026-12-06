@@ -1726,6 +1726,67 @@ Team-members-list{
   font-size: 12px;
   text-align: left;
 }
+.invitations-list {
+  display: grid;
+  gap: 12px;
+}
+.invitation-card {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid #d6d3d1;
+  border-radius: 8px;
+  background: var(--color-white);
+  box-shadow: 0 2px 6px rgba(28, 25, 23, 0.05);
+}
+.invitation-avatar {
+  background: var(--color-primary);
+}
+.invitation-details {
+  min-width: 0;
+}
+.invitation-details h2 {
+  margin: 0 0 3px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.invitation-details p {
+  margin: 0;
+  color: var(--color-slate-600);
+  font-size: 13px;
+}
+.invitation-details time {
+  color: #a8a29e;
+  font-size: 12px;
+}
+.invitation-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.invitation-actions button {
+  min-height: 34px;
+}
+.invitation-actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+.invitation-status {
+  color: var(--color-slate-600);
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .invitation-card {
+    grid-template-columns: 46px minmax(0, 1fr);
+  }
+  .invitation-actions {
+    grid-column: 1 / -1;
+    justify-self: end;
+  }
+}
 
 @media (max-width: 600px) {
   .friends-container {

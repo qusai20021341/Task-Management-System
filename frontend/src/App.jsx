@@ -14,6 +14,7 @@ import axios from "axios";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import Team from "./pages/Team";
 import Friends from "./pages/Friends";
+import Invitations from "./pages/Invitations";
 const API_URL = "https://localhost:7160";
 
 function App() {
@@ -64,6 +65,7 @@ function App() {
             <Route path="/tasks" element={<MyTasks />} />
             <Route path="/team" element={<Team />} />
             <Route path="/friends" element={<Friends />} />
+            <Route path="/invitations" element={<Invitations />} />
             <Route path="/tasks/:projectId/:teamCreatorId" element={<Tasks />} />
           </Route>
         </Route>

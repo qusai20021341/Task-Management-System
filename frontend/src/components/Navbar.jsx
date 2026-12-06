@@ -60,6 +60,7 @@ const Navbar = ({ currentUser, onLogout }) => {
           <Link className="nav-item" to="/">Teams</Link>
           <Link className="nav-item" to="/tasks">Tasks</Link>
           <Link className="nav-item" to="/friends">Friends</Link>
+          <Link className="nav-item" to="/invitations">Invitations</Link>
           <button className="nav-logout" type="button" onClick={handleLogout} disabled={isLoggingOut}>
             <FiLogOut /> {isLoggingOut ? "Signing out..." : "Logout"}
           </button>
@@ -87,6 +88,7 @@ const Navbar = ({ currentUser, onLogout }) => {
         <Link to="/" onClick={closeMenu}>Teams</Link>
         <Link to="/tasks" onClick={closeMenu}>Tasks</Link>
         <Link to="/friends" onClick={closeMenu}>Friends</Link>
+        <Link to="/invitations" onClick={closeMenu}>Invitations</Link>
         <button className="app-sidebar-logout" type="button" onClick={handleLogout} disabled={isLoggingOut}>
           <FiLogOut /> {isLoggingOut ? "Signing out..." : "Logout"}
         </button>
